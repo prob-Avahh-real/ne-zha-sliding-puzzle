@@ -57,6 +57,6 @@ If you would like to contribute to the project, please fork the repository and s
 
 ## License
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+This project is licensed under the Apache License 2.0. See the LICENSE file for more details.
 
 Enjoy playing the Ne Zha Sliding Puzzle!
